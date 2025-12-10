@@ -1,0 +1,1 @@
+javascript:var textspam = prompt('What text do you want to spam?');setInterval(function () {socket.emit('talk',{text:textspam})}, 157);
