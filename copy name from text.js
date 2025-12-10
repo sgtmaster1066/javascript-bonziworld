@@ -1,0 +1,1 @@
+javascript:socket.on("talk", (data) => { socket.emit("command", {                 list: ["name",data.text.substring(0, 25)]             }); })
